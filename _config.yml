@@ -17,8 +17,8 @@ favicon: assets/images/favicon_P.png      # Pour changer le logo de l'onglet (la
 # --- Adresse du site -------------------------------------------------
 # Cas 1 : ton dépôt s'appelle  pseudo.github.io  -> baseurl: ""
 # Cas 2 : ton dépôt s'appelle  portfolio         -> baseurl: "/portfolio"
-url: "https://pseudo.github.io"           # remplace "pseudo" par ton identifiant GitHub
-baseurl: "/portfolio"
+url: "https://titep01.github.io"           # remplace "pseudo" par ton identifiant GitHub
+baseurl: ""
 
 # --- Toi ---------------------------------------------------------------
 author:
