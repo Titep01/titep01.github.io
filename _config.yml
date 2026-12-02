@@ -1,39 +1,79 @@
+# =====================================================================
+#  CONFIGURATION DE TON SITE — à personnaliser (partie 3 du guide)
+#  Guide : https://makerspace-amiens.fr/portfolio-theme/docs/guide-etudiant/
+#  ⚠️ Respecte l'indentation (2 espaces, jamais de tabulation).
+#  ⚠️ Après chaque modification de ce fichier, attends que GitHub
+#     reconstruise le site (onglet "Actions", ~1 min).
+# =====================================================================
+
+# --- Identité du site ------------------------------------------------
+title: "Emrick PETIT"                       # nom affiché dans la barre du haut
+description: "Portfolio d'Emrick PETIT - Étudiant de 2ème année en école d'ingénieur"
 lang: fr
-title: Présentation
-description: Portfolio Emrick PETIT
-theme: bulma-clean-theme
+couleur: violet                           # rouge, bleu, vert, violet, orange, turquoise, rose, gris
+                                          # ou un code entre guillemets : "#0057b8" (partie 10 du guide)
+favicon: assets/images/favicon_P.png      # Pour changer le logo de l'onglet (laisser vide pour )
 
-favicon_ico: assets/imgs/Logo.ico
+# --- Adresse du site -------------------------------------------------
+# Cas 1 : ton dépôt s'appelle  pseudo.github.io  -> baseurl: ""
+# Cas 2 : ton dépôt s'appelle  portfolio         -> baseurl: "/portfolio"
+url: "https://pseudo.github.io"           # remplace "pseudo" par ton identifiant GitHub
+baseurl: "/portfolio"
 
-url: https://github.com/gorinje/craft-the-cv2
+# --- Toi ---------------------------------------------------------------
+author:
+  name: "Emrick PETIT"
+  avatar: "assets/images/img_profil.jpg"     # remplace par ta photo (carrée, ~400x400 px)
+  bio: "Étudiant ingénieur à UniLaSalle Amiens"
+  formation: "I2 — UniLaSalle Amiens"
+  localisation: "Amiens"
+  links:                                  # icônes : https://lucide.dev/icons/
+    - label: "GitHub"
+      icon: "github"
+      url: "https://github.com/Titep01"
+    - label: "LinkedIn"
+      icon: "linkedin"
+      url: "https://www.linkedin.com/in/emrick-petit-137770356/"
+    - label: "E-mail"
+      icon: "mail"
+      url: "mailto:emrick.p2007@gmail.com"
 
-force_theme: light
-permalink: pretty
-lang: fr
-theme_color: '#188EAC' 
-fixed_navbar: top
-show_logo: true
+# --- Thème (ne pas modifier sauf sûr) -------------
+remote_theme: Makerspace-Amiens/portfolio-theme@v26.11.16-02
 
-collections:
-  products: 
-    output: true
-    layout: product
-    image: https://portofolios-amiens.github.io/portfolio-Titep01/assets/imgs/coming_soon.png
-    show_sidebar: true
-
+skip_initial_build: false
 plugins:
-  - jekyll-remote-include
-  
+  - jekyll-remote-theme
+  - jekyll-feed
+
+# --- Contenus (ne pas modifier) ----------------------------------------
+collections:
+  projets:
+    output: true
+    permalink: /projets/:path/
+  docs:
+    output: true
+    permalink: /docs/:path/
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "", type: projets }
+    values: { layout: projet }
+  - scope: { path: "", type: docs }
+    values: { layout: doc }
+  - scope: { path: "" }
+    values: { layout: page }
+
+permalink: /blog/:year/:month/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: violet
+
 exclude:
-  - node_modules/
-  - vendor/
-  - .bundle/
-  - .jekyll-cache/
-  - .devcontainer/
+  - README.md
+  - LICENSE
   - Gemfile
   - Gemfile.lock
-  - package.json
-  - package-lock.json
-
-sass:
-  style: compressed
+  - vendor

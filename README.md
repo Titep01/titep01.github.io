@@ -1,36 +1,28 @@
-[![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-2972f46106e565e64193e422d61a12cf1da4916b45550586e14ef0a7c637dd04.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=23675366)
-# Modèle de CV
+# Construis ton site — modèle de portfolio MakerSpace UniLaSalle Amiens
 
-Template pour la création d'un CV type projet pour le MakerSpace. Ce template utilise le thème [bulma-clean-theme](https://github.com/chrisrhymes/bulma-clean-theme). Ce CV est personnalisable selon vos envies, vous trouverez sur le site [csrhymes](https://www.csrhymes.com/bulma-clean-theme/) d'autres exemples de disposition de contenu que vous pouvez facilement intégrer dans ce CV.
+Modèle de site personnel pour les élèves ingénieurs : **accueil, qui suis-je + CV, projets en cartes, blog / journal de bord, et documentation avec table des matières.**
 
-**Activation du site :** > Pour voir votre portfolio en ligne, [cliquez ici pour aller dans les réglages](../../settings/pages) et sous **Build and deployment > Source**, choisissez **GitHub Actions**.
+📖 **Guide pas à pas, démonstration et boîte à outils : <https://makerspace-amiens.fr/portfolio-theme/>**
 
-### Comment Utiliser ce Repository ?
+## Démarrer en 3 minutes
 
-- Modifiez les fichiers [index.md](index.md) (pour la page d'accueil), [parcours.md](parcours.md) (pour mon parcours) et les fichiers du dossier [_projets](_projets) (pour vos réalisations)
-- La génération du site correspondant se réalise automatiquement au moyen des [actions github](https://github.com/unilasalle-amiens/modele-de-cv/actions) et se déploie sur une [page github](https://github.com/unilasalle-amiens/modele-de-cv/settings/pages).
-- En cas de problème, ou pour personnaliser votre CV, la documentation du projet est disponible à cette [adresse](https://www.csrhymes.com/bulma-clean-theme/docs/).
+1. **Use this template → Create a new repository**, nommé `ton-pseudo.github.io`, public.
+2. **Settings → Pages** → *Deploy from a branch* → `main` / `(root)` → **Save**.
+3. Modifie `_config.yml` (ton nom, ton pseudo dans `url`) → **Commit**.
 
-### Comment publier le résultat ?
-Une fois ton CV terminé :
+Ton site est en ligne à `https://ton-pseudo.github.io` après 1 à 2 minutes.
 
-1. **Fork** ce dépôt sur ton compte personnel.
-2. Va dans les **Settings** de ton fork et renomme le dépôt en `ton-pseudo.github.io`.
-3. Va dans l'onglet **Actions** et clique sur le bouton vert pour activer les déploiements.
-4. Dans **Settings > Pages**, assure-toi que la source est "GitHub Actions".
-5. Modifie ton fichier `_config.yml` :
-   - `url: "https://ton-pseudo.github.io"`
-   - `baseurl: ""`
-6. Fais un petit changement (ex: ajoute une ligne dans le README) et fais un **Push**.
+## Où écrire quoi ?
 
-### Comment Utiliser ce Repository localement ?
-- L'outil [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) permet de récupérer localement votre projet ainsi que de pousser ("push") vos modifications.
-- Un éditeur de code, par exemple [Visual Studio Code](https://code.visualstudio.com/) ou [Sublime Text](https://www.sublimetext.com/), comprennet des éditeurs de fichier MarkDown (.md) facilitant la modification et la création de nouveaux fichiers.
-- Le compilateur [Jekyll](https://jekyllrb.com/docs/) permet de compiler localement vos fichiers MarkDowns et de prévisaliser le résultat directement sur votre ordinateur.
+| Je veux… | Fichier |
+|---|---|
+| Changer mon nom, ma photo, mes liens | `_config.yml` |
+| Me présenter | `about.md` |
+| Remplir mon CV | `_data/cv.yml` |
+| Ajouter un projet | un fichier dans `_projets/` |
+| Publier une news / un journal | `_posts/AAAA-MM-JJ-titre.md` |
+| Écrire une doc | un fichier dans `_docs/` |
 
-### Documentation utile
-* Ce projet est librement adapté du [template](https://github.com/Makerspace-Amiens/template-project) du [Makerspace](https://github.com/Makerspace-Amiens/template-project). La plupart des informations pour prendre en main la modification et la compilation est disponible dans sa [documentation](https://makerspace-amiens.fr/template-project/).
-* Un [Wiki](https://github.com/unilasalle-amiens/modele-de-cv/wiki) est spécifiquement mis à disposition pour toutes les modifications qui concernent le modèle de CV.
+Chaque dossier contient un exemple à copier ou à remplacer.
 
-## Contact
-* Si vous avez des questions ou des suggestions, privilégiez le forum Moodle afin de faire bénéficier de vos questions à tous.
+Thème : [`Makerspace-Amiens/portfolio-theme`](https://github.com/Makerspace-Amiens/portfolio-theme) (Jekyll + [Bulma](https://bulma.io/)), licence MIT.

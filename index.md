@@ -1,26 +1,10 @@
 ---
-layout: promo-page
-title: Présentation
-description: Page de présentation
-menubar: menu_bar
-hero_image: assets/imgs/img_profil.jpg
-hero_image_alt: Image profil
-hero_image_ratio: is-1by1
-robots: noindex
+layout: home
+title: Accueil
+# hero_title: "Bonjour, je suis Prénom 👋"     # optionnel, sinon ton nom
+# hero_subtitle: "Élève ingénieur·e passionné·e de robotique"
 ---
 
-# Emrick PETIT
+## Bienvenue !
 
-Etudiant en 2ème année de prépa-intégrée cycle ingénieur à Unilasalle-Amiens
-
-A la recherche d'un contrat d'apprentissage en alternance alternance à partir de septembre 2027
-
-#### Contacts :
-
-<a href="tel:+33769078727">Téléphone : +33 7 69 07 87 27</a>
-
-[E-mail : emrick.p2007@gmail.com](mailto:emrick.p2007@gmail.com)
-
-[LinkedIn](https://www.linkedin.com/in/emrick-petit-137770356)
-
-Permis B (boite automatique)
+Je suis Emrick PETIT, actuellement étudiant en 2e année d'école d'ingénieur à UniLaSalle Amiens. Ce portfolio présente mon parcours scolaire et professionnel ainsi que les projets auxquels j'ai contribué. N'hésitez pas à revenir régulièrement, car je mets mes projets en cours à jour !

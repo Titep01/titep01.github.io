@@ -1,0 +1,73 @@
+# =====================================================================
+#  MON CV — affiché sur la page "Qui suis-je" (/about/)
+#  Supprime les blocs qui ne te concernent pas, ajoute-en autant que nécessaire.
+#  icon = nom d'icône Lucide : https://lucide.dev/icons/
+# =====================================================================
+
+# pdf: "/assets/cv/cv.pdf"    # dépose ton CV dans assets/cv/ puis décommente : un bouton « Télécharger mon CV » apparaît
+
+sections:
+  - titre: "Formation"
+    icon: graduation-cap
+    elements:
+      - periode: "2026 — aujourd'hui"
+        titre: "Cycle ingénieur — I2"
+        organisme: "UniLaSalle Amiens"
+        lieu: "Amiens"
+        description: |
+          - Électronique théorique et pratique
+          - Mathématiques
+          - Microcontrôleur et robotique mobile
+          - Prototypage et gestion de projets
+      - periode: "2025"
+        titre: "Baccalauréat général"
+        organisme: "Cité Scolaire Intertationale Ferney-Voltaire - Site Saint-Genis-Pouilly"
+        description:  |
+          - Spécialités : Mathématiques - Physique
+          - Mention bien - Section européenne (anglais)
+
+
+  - titre: "Expériences"
+    icon: briefcase
+    elements:
+      - periode: "Été 2026"
+        titre: "Opérateur machine de conditionnement mécanique - Intérim"
+        organisme: "Idemia Secure Transaction"
+        type de poste: "Intérim"
+        description: |
+          - Conduite de machines de mise sous pli de cartes bancaires
+          - Réglage de robots industriels d'emballage
+          - Maintenance de premier niveau
+          - Contrôle qualité et traçabilité
+          - Travail dans un milieu de haute sécurité et confidentialité
+          
+  - titre: "Engagement"
+    icon: users
+    elements:
+      - periode: "2026 - aujourd'hui"
+        titre: "Responsable Développement Durable et Responsabilité Sociétale (DD&RS)"
+        organisme: "UniMakers"
+        description: |
+          Membre actif et responsable des actions environnementales et de la limitation des déchets au sein d'une association de robotique
+      - periode: "2026 - aujourd'hui"
+        titre: "Trésorier"
+        organisme: "UniSoft"
+        description: |
+          Gestion de l’inventaire et de la trésorerie d’une association d’airsoft
+      - periode: "2018 - 2022"
+        titre: "Membre du réseau Sentinelle"
+        organisme: "Collège de Péron (01)"
+        description: |
+          Formé et sensibilisé à la lutte contre le harcèlement scolaire et professionnel
+
+langues:
+  - langue: "Français"
+    niveau: "Langue maternelle"
+  - langue: "Anglais"
+    niveau: "C1"
+  - langue: "Allemand"
+    niveau: "B1"
+
+outils: ["Onshape", "KiCad", "VS-Code", "C", "C++", "Python", "Markdown", "Bases d'HTML", "Suite Microsoft"]
+interets: ["Robotique", "Impression 3D", "Modélisation"]
+savoir-être: ["Curieux", "Responsable", Créatif]
