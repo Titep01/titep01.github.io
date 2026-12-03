@@ -4,7 +4,7 @@
 #  icon = nom d'icône Lucide : https://lucide.dev/icons/
 # =====================================================================
 
-# pdf: "/assets/cv/cv.pdf"    # dépose ton CV dans assets/cv/ puis décommente : un bouton « Télécharger mon CV » apparaît
+pdf: "/assets/cv/CV Emrick PETIT_FR.pdf"    # dépose ton CV dans assets/cv/ puis décommente : un bouton « Télécharger mon CV » apparaît
 
 sections:
   - titre: "Formation"
